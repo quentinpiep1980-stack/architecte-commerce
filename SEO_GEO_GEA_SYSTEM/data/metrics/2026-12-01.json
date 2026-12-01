@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-01",
+ "cycle": "complet (1er mardi du mois)",
+ "search_console": {
+  "statut": "connecté",
+  "periode": "données jusqu'au 29/11/2026",
+  "j28": {
+   "clics": 32,
+   "impressions": 2262,
+   "ctr": 0.0141,
+   "position": null,
+   "note": "série quotidienne 02/11 au 29/11"
+  },
+  "j28_precedent": {
+   "clics": 15,
+   "impressions": 1045,
+   "note": "05/10 au 01/11"
+  },
+  "j7": {
+   "clics": 13,
+   "impressions": 777,
+   "note": "23/11 au 29/11 ; semaine précédente (16 au 22/11) 5 clics, 613 impressions"
+  },
+  "top_pages": [
+   [
+    "/guides/plu-paris-commerce",
+    18,
+    313,
+    3.8
+   ],
+   [
+    "/vitrine-et-devanture-commerce",
+    6,
+    286,
+    15.0
+   ],
+   [
+    "/guides/budget-renovation-commerce",
+    2,
+    151,
+    35.6
+   ],
+   [
+    "/guides/architecte-obligatoire-commerce",
+    1,
+    98,
+    11.0
+   ],
+   [
+    "/guides/calendrier-ouverture-magasin",
+    1,
+    140,
+    10.6
+   ],
+   [
+    "/guides/erp-commerce-categorie-effectif",
+    1,
+    353,
+    23.7
+   ],
+   [
+    "/mentions-legales",
+    1,
+    29,
+    11.6
+   ],
+   [
+    "/",
+    0,
+    405,
+    59.9
+   ],
+   [
+    "/votre-projet",
+    0,
+    211,
+    35.5
+   ]
+  ],
+  "top_requetes": [
+   [
+    "architecte commerce",
+    0,
+    212,
+    56.4,
+    "/"
+   ],
+   [
+    "architecte pour commerce",
+    0,
+    105,
+    39.8,
+    "/votre-projet"
+   ],
+   [
+    "architecte pour commerce",
+    0,
+    71,
+    80.5,
+    "/"
+   ],
+   [
+    "prix aménagement local commercial au m2",
+    0,
+    53,
+    58.6,
+    "/guides/budget-renovation-commerce"
+   ],
+   [
+    "devanture de magasin à paris",
+    0,
+    51,
+    37.1,
+    "/vitrine-et-devanture-commerce"
+   ],
+   [
+    "calcul effectif erp type m",
+    0,
+    42,
+    36.9,
+    "/guides/erp-commerce-categorie-effectif"
+   ],
+   [
+    "faisabilité local commercial",
+    0,
+    35,
+    20.4,
+    "/diagnostic-local-commercial"
+   ],
+   [
+    "architecte pour commerce",
+    0,
+    34,
+    16.0,
+    "/guides/architecte-obligatoire-commerce"
+   ]
+  ],
+  "j7_architecte_commerce": {
+   "impressions": 60,
+   "position": 37.8,
+   "page": "/"
+  },
+  "positions_4_20": [
+   [
+    "architecte pour commerce",
+    "/guides/architecte-obligatoire-commerce",
+    16.0,
+    34
+   ],
+   [
+    "déploiement réseau d'enseigne",
+    "/concept-et-deploiement-enseigne",
+    16.9,
+    16
+   ],
+   [
+    "date ouverture",
+    "/guides/calendrier-ouverture-magasin",
+    10.4,
+    5
+   ],
+   [
+    "enseigne boulangerie devanture commerce",
+    "/vitrine-et-devanture-commerce",
+    19.2,
+    10
+   ],
+   [
+    "erp magasin negoce",
+    "/guides/erp-commerce-categorie-effectif",
+    18.7,
+    7
+   ]
+  ],
+  "mauvaises_pages": [
+   [
+    "architecte pour commerce",
+    "/votre-projet",
+    "/"
+   ],
+   [
+    "étude de faisabilité local commercial",
+    "/votre-projet",
+    "/avant-signature-bail-commercial"
+   ],
+   [
+    "faisabilité local commercial",
+    "/diagnostic-local-commercial",
+    "/avant-signature-bail-commercial"
+   ],
+   [
+    "quentin piepszownik",
+    "/mentions-legales",
+    "/a-propos"
+   ],
+   [
+    "enseigne boulangerie devanture commerce",
+    "/vitrine-et-devanture-commerce",
+    "/guides/enseigne-paris"
+   ]
+  ],
+  "autres_sites": []
+ },
+ "vercel": {
+  "statut": "non activé",
+  "visiteurs_7j": null,
+  "pages_vues_7j": null,
+  "top_pages": [],
+  "origines": [],
+  "ia": [],
+  "clic_telephone": null,
+  "formulaire_envoye": null
+ },
+ "formulaire": {
+  "n8n": "non mesurable (historique non conservé)",
+  "formulaire_envoye_7j": null
+ },
+ "positions": {
+  "panel": 24,
+  "top3": 2,
+  "top10": 3,
+  "top20": 6
+ },
+ "geo": {
+  "demandes": 20,
+  "cite": 0,
+  "mentionne": 0,
+  "absent": 20
+ },
+ "audit": {
+  "erreurs": 0,
+  "avertissements": 54,
+  "empreinte": "eda634c372c242b7"
+ },
+ "publie": [
+  "/guides/cuisine-livraison-dark-kitchen-paris"
+ ],
+ "modifie": [
+  "/architecte-restaurant",
+  "/guides/changement-destination-local-commercial"
+ ],
+ "deploiement": {
+  "commit": "78d307e",
+  "id": "dpl_96b5UD1h1tDmvq44LaCxPq5v9St6",
+  "etat": "READY"
+ },
+ "indexnow": {
+  "execution_n8n": "94797",
+  "statut": "success"
+ }
+}
