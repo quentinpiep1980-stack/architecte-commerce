@@ -45,6 +45,7 @@ Sites du même architecte : kalya-architecte.fr (Kalya Architecte à Paris) ; ar
 - [Transformer un local en commerce ou en restaurant : trois régimes à ne pas confondre](https://architecte-commerce.fr/guides/changement-destination-local-commercial): Transformer un bureau, un atelier ou une boutique en commerce ou en restaurant : destinations et sous-destinations, déclaration préalable ou permis, PLU de Paris, type d'ERP.
 - [PLU de Paris et commerce : les rez-de-chaussée sous protection](https://architecte-commerce.fr/guides/plu-paris-commerce): Le PLU bioclimatique de Paris et les commerces : rez-de-chaussée protégés (UG.1.4.2), devantures (UG.2.1.4), dark stores et dark kitchens interdits sur rue.
 - [Terrasse d'un café ou d'un restaurant à Paris : autorisation, règles, délais](https://architecte-commerce.fr/guides/terrasse-restaurant-paris): Terrasse à Paris : autorisation de la Ville, instruction en deux mois (cinq pour une terrasse fermée), passage piéton de 1,60 m, terrasses estivales.
+- [Cuisine de livraison (dark kitchen) à Paris : ce que le PLU permet, et où](https://architecte-commerce.fr/guides/cuisine-livraison-dark-kitchen-paris): Cuisine de livraison (dark kitchen) à Paris : une sous-destination à part (R151-28), exclue des rez-de-chaussée sur rue par le PLU (UG.1.3.5).
 
 ## Outils
 - [Ce local est-il bon ?](https://architecte-commerce.fr/diagnostic-local-commercial): Outil en ligne gratuit : 12 questions pour tester un local commercial avant le bail (activité, PLU de Paris, extraction, accessibilité, devanture).

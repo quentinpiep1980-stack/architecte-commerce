@@ -32,8 +32,8 @@
   "lastmod": "2026-10-09"
  },
  "/architecte-restaurant": {
-  "empreinte": "55b9e1b2849d14e7",
-  "lastmod": "2026-11-24"
+  "empreinte": "daed40b4bc7ccf19",
+  "lastmod": "2026-12-01"
  },
  "/architecte-showroom": {
   "empreinte": "62bd58aacb19b27c",
@@ -64,8 +64,8 @@
   "lastmod": "2026-10-09"
  },
  "/guides": {
-  "empreinte": "da5e050955aa372f",
-  "lastmod": "2026-11-24"
+  "empreinte": "d5543ad7c16a44b9",
+  "lastmod": "2026-12-01"
  },
  "/guides/accessibilite-commerce": {
   "empreinte": "a7b57a84453443b6",
@@ -92,8 +92,12 @@
   "lastmod": "2026-10-09"
  },
  "/guides/changement-destination-local-commercial": {
-  "empreinte": "435b9ddbdcc73a0b",
-  "lastmod": "2026-10-09"
+  "empreinte": "8af0a41f487e4a8f",
+  "lastmod": "2026-12-01"
+ },
+ "/guides/cuisine-livraison-dark-kitchen-paris": {
+  "empreinte": "3e23d032985516f6",
+  "lastmod": "2026-12-01"
  },
  "/guides/enseigne-paris": {
   "empreinte": "979773d90f71a0d8",
@@ -132,8 +136,8 @@
   "lastmod": "2026-10-09"
  },
  "/plan-du-site": {
-  "empreinte": "8ab1e19ab625f3ae",
-  "lastmod": "2026-11-24"
+  "empreinte": "97c9783f00522fe3",
+  "lastmod": "2026-12-01"
  },
  "/references": {
   "empreinte": "4e8f8023c889b038",

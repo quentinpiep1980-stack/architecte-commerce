@@ -213,6 +213,7 @@ SOURCES = {
     "copro3": ("Loi n° 65-557 du 10 juillet 1965, article 3 (parties communes)", LL + "LEGIARTI000037671848", "version en vigueur"),
     "copro8": ("Loi n° 65-557 du 10 juillet 1965, article 8 (règlement de copropriété, destination de l'immeuble)", LL + "LEGIARTI000041587248", "version en vigueur"),
     "copro9": ("Loi n° 65-557 du 10 juillet 1965, article 9 (droits de chaque copropriétaire sur ses parties privatives)", LL + "LEGIARTI000051749498", "version en vigueur"),
+    "plub2025": ("PLU bioclimatique de Paris, règlement, tome 1, version approuvée par délibération du Conseil de Paris des 16 au 19 décembre 2025 (définitions des sous-destinations, UG.1.3.5)", "https://data.geopf.fr/annexes/gpu/documents/DU_75056/ab895285a1be6ca045127a6bb628cfaa/75056_reglement_20260616.pdf", "document du Géoportail de l'urbanisme consulté le 1er décembre 2026"),
     "a2016e": ("Arrêté du 10 novembre 2016 modifié, article 5 (entrepôt ; cuisine dédiée à la vente en ligne)", LL + "LEGIARTI000047336582", "version en vigueur depuis le 25 mars 2023"),
     "l1259": ("Code de l'environnement, article L125-9 (annexe environnementale au-delà de 2 000 m²)", LF + "LEGIARTI000025118427", "version en vigueur"),
     "r1642": ("Code de la construction et de l'habitation, article R164-2 (règles applicables aux ERP existants, 5e catégorie)", LF + "LEGIARTI000043819297", "version en vigueur depuis le 1er juillet 2021"),
