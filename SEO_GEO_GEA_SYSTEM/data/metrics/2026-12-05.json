@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-05",
+ "cycle": "court",
+ "search_console": {
+  "statut": "connecté",
+  "j28": {
+   "clics": 33,
+   "impressions": 2606,
+   "ctr": 0.0127,
+   "position": 26.7
+  },
+  "j28_precedent": {
+   "clics": 20,
+   "impressions": 1283
+  },
+  "j7": {
+   "clics": 9,
+   "impressions": 890
+  },
+  "j7_precedent": {
+   "clics": 11,
+   "impressions": 749
+  },
+  "periode": "06/11 au 03/12/2026 (série quotidienne) ; somme par page sur last_28d : 30 clics, 2681 impressions",
+  "top_pages": [
+   [
+    "/guides/plu-paris-commerce",
+    16,
+    329,
+    4.3
+   ],
+   [
+    "/vitrine-et-devanture-commerce",
+    6,
+    296,
+    15.6
+   ],
+   [
+    "/guides/erp-commerce-categorie-effectif",
+    2,
+    433,
+    22.9
+   ],
+   [
+    "/guides/budget-renovation-commerce",
+    2,
+    154,
+    31.7
+   ],
+   [
+    "/guides/architecte-obligatoire-commerce",
+    1,
+    165,
+    11.9
+   ],
+   [
+    "/guides/calendrier-ouverture-magasin",
+    1,
+    146,
+    10.9
+   ],
+   [
+    "/mentions-legales",
+    1,
+    35,
+    11.8
+   ],
+   [
+    "/honoraires",
+    1,
+    33,
+    7.3
+   ]
+  ],
+  "top_requetes": [
+   [
+    "architecte commerce",
+    0,
+    222,
+    51.9,
+    "/"
+   ],
+   [
+    "architecte pour commerce",
+    0,
+    108,
+    39.1,
+    "/votre-projet"
+   ],
+   [
+    "architecte pour commerce",
+    0,
+    73,
+    80.3,
+    "/"
+   ],
+   [
+    "architecte pour commerce",
+    0,
+    54,
+    16.1,
+    "/guides/architecte-obligatoire-commerce"
+   ],
+   [
+    "calcul effectif erp type m",
+    0,
+    50,
+    36.2,
+    "/guides/erp-commerce-categorie-effectif"
+   ],
+   [
+    "prix aménagement local commercial au m2",
+    0,
+    47,
+    57.2,
+    "/guides/budget-renovation-commerce"
+   ],
+   [
+    "faisabilité local commercial",
+    0,
+    44,
+    19.4,
+    "/diagnostic-local-commercial"
+   ],
+   [
+    "devanture de magasin à paris",
+    0,
+    43,
+    35.9,
+    "/vitrine-et-devanture-commerce"
+   ]
+  ],
+  "positions_4_20": [
+   [
+    "architecte pour commerce",
+    "/guides/architecte-obligatoire-commerce",
+    16.1,
+    54
+   ],
+   [
+    "faisabilité local commercial",
+    "/diagnostic-local-commercial",
+    19.4,
+    44
+   ],
+   [
+    "déploiement réseau d’enseigne",
+    "/concept-et-deploiement-enseigne",
+    17.3,
+    11
+   ],
+   [
+    "classement erp commerce",
+    "/guides/erp-commerce-categorie-effectif",
+    19.1,
+    13
+   ]
+  ],
+  "mauvaises_pages": [
+   [
+    "architecte pour commerce",
+    "/votre-projet",
+    239
+   ],
+   [
+    "étude de faisabilité local commercial",
+    "/diagnostic-local-commercial",
+    56
+   ],
+   [
+    "faisabilité local commercial",
+    "/diagnostic-local-commercial",
+    47
+   ],
+   [
+    "quentin piepszownik",
+    "/mentions-legales",
+    15
+   ]
+  ],
+  "autres_sites": []
+ },
+ "vercel": {
+  "statut": "non activé",
+  "visiteurs_7j": null,
+  "pages_vues_7j": null,
+  "top_pages": [],
+  "origines": [],
+  "ia": [],
+  "clic_telephone": null,
+  "formulaire_envoye": null
+ },
+ "formulaire": {
+  "n8n": "non mesurable (historique non conservé)",
+  "formulaire_envoye_7j": null
+ },
+ "positions": {
+  "panel": 0,
+  "top3": null,
+  "top10": null,
+  "top20": null,
+  "note": "non relevé (samedi, cycle court)"
+ },
+ "geo": {
+  "demandes": 0,
+  "cite": null,
+  "mentionne": null,
+  "absent": null,
+  "note": "non relevé (samedi, cycle court)"
+ },
+ "audit": {
+  "erreurs": 0,
+  "avertissements": 52
+ },
+ "publie": [],
+ "modifie": [
+  "/guides/calendrier-ouverture-magasin (title et description, C07)"
+ ],
+ "deploiement": {
+  "commit": "1a14f1b",
+  "id": "dpl_5YVBkfQzUqAvVLZbcUpB3VD4ynD3",
+  "etat": "READY"
+ },
+ "indexnow": {
+  "execution": "105442",
+  "statut": "success"
+ }
+}
