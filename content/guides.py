@@ -66,8 +66,8 @@ PAGES = [
     {
         "path": "/guides/calendrier-ouverture-magasin", "kind": "guide", "short": "Calendrier d'ouverture",
         "teaser": "Les délais d'autorisation, scénario par scénario.",
-        "title": "Calendrier d'ouverture d'un magasin : délais d'autorisation | Kalya",
-        "description": "Construire le calendrier d'ouverture d'un commerce : chemin critique du bail à l'ouverture, délais d'instruction (1, 2, 4, 5 mois), saisine de la commission, simulateur de scénarios.",
+        "title": "Ouvrir un commerce : calendrier et délais | Kalya",
+        "description": "Calendrier d'ouverture d'un commerce : du bail à l'ouverture, délais d'instruction (1, 2, 4, 5 mois), saisine de la commission, simulateur de scénarios.",
         "h1": "Calendrier d'ouverture : le chemin critique, du bail à la vitrine allumée",
         "answer": "Le calendrier d'un commerce se lit comme un chemin critique : bail, conception, dossiers, consultation, chantier, réception, ouverture. Côté administration, les délais d'instruction courent en parallèle : un mois pour une déclaration préalable (deux en secteur protégé), deux pour une enseigne, quatre pour une autorisation de travaux ERP, cinq pour un permis de construire ERP.",
         "bullets": [
