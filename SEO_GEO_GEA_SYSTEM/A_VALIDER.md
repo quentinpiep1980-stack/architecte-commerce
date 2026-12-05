@@ -21,6 +21,7 @@ Le pilote (`AUTOPILOT.md` §8) inscrit ici ce qu'il ne fait pas seul. Format : d
 - 01/12/2026 — **Annuaires** (lecture seule, contrôle mensuel) : larchitecte.net, Pappers, societe.com et infobel affichent bien « Kalya Architecte, 71 rue du Cherche-Midi, 75006 Paris » ; le téléphone n'apparaît pas dans les extraits lus. infobel titre toujours la fiche « Architecte ERP Paris ». docubiz.fr présente l'entreprise sous « FIXIA ARCHITECTE à Montmorency » (dénomination usuelle Kalya Architecte) : à vérifier si vous souhaitez une présentation homogène.
 
 ## Tranché
+- 05/12/2026 — **Site arrêté** : « stope le site. il ne marche pas. va dans ionos pour faire redirection vers architecte-erp.fr. et fais ce qu'il faut dans vercel et github sans rien détruire. juste on stope on ne consomme plus » (Quentin). Les points « En attente » ci-dessus sont suspendus.
 - 21/11/2026 — Téléphone : « 07 56 83 24 28 — c'est le numéro qu'il faut afficher partout » (Quentin). Vérifié sur architecte-commerce.fr le 21/11 (233 occurrences, aucune autre).
 - 18/11/2026 — Refonte « Devanture » mise en production (« go »).
 - 17/11/2026 — Pas de série de pages par ville ou par arrondissement.
